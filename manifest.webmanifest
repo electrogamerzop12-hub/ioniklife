@@ -1,0 +1,17 @@
+{
+  "name": "IONIK | Play Beyond",
+  "short_name": "IONIK",
+  "description": "Performance hydration. Premium stainless steel hydration for the athlete in everyone.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c110f",
+  "theme_color": "#141916",
+  "icons": [
+    {
+      "src": "assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
